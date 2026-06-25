@@ -1,0 +1,41 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin-top: 15px;
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+table th {
+  background: #1f2937;
+  color: white;
+}
+
+.admin-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,.08);
+}
+
+.editar {
+  background: #2563eb;
+  color: white;
+}
+
+.eliminar {
+  background: #dc2626;
+  color: white;
+}
+
+#nueva-categoria {
+  background: #16a34a;
+  color: white;
+}
+

@@ -1,0 +1,57 @@
+[
+{
+"id": 1,
+"nombre": "Hamburguesa Clásica",
+"descripcion": "Carne, queso y tomate",
+"precio": 12000,
+"stock": 20,
+"imagen": "https://picsum.photos/300?1",
+"disponible": true,
+"eliminado": false,
+"categoriaId": 1
+},
+{
+"id": 2,
+"nombre": "Hamburguesa Doble",
+"descripcion": "Doble carne y cheddar",
+"precio": 15000,
+"stock": 15,
+"imagen": "https://picsum.photos/300?2",
+"disponible": true,
+"eliminado": false,
+"categoriaId": 1
+},
+{
+"id": 3,
+"nombre": "Pizza Muzzarella",
+"descripcion": "Muzzarella tradicional",
+"precio": 18000,
+"stock": 10,
+"imagen": "https://picsum.photos/300?3",
+"disponible": true,
+"eliminado": false,
+"categoriaId": 2
+},
+{
+"id": 4,
+"nombre": "Pizza Especial",
+"descripcion": "Jamón y morrones",
+"precio": 22000,
+"stock": 8,
+"imagen": "https://picsum.photos/300?4",
+"disponible": true,
+"eliminado": false,
+"categoriaId": 2
+},
+{
+"id": 5,
+"nombre": "Coca Cola",
+"descripcion": "Botella 1.5L",
+"precio": 4000,
+"stock": 50,
+"imagen": "https://picsum.photos/300?5",
+"disponible": true,
+"eliminado": false,
+"categoriaId": 3
+}
+]

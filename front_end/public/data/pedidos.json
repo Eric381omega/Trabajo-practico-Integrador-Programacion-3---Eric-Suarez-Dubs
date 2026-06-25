@@ -1,0 +1,18 @@
+[
+{
+"id": 1,
+"usuarioId": 2,
+"fecha": "2026-06-01",
+"estado": "TERMINADO",
+"formaPago": "TARJETA",
+"detalles": [
+{
+"idProducto": 1,
+"cantidad": 2,
+"subtotal": 24000
+}
+],
+"total": 24000,
+"eliminado": false
+}
+]

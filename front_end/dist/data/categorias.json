@@ -1,0 +1,20 @@
+[
+{
+"id": 1,
+"nombre": "Hamburguesas",
+"descripcion": "Hamburguesas artesanales",
+"eliminado": false
+},
+{
+"id": 2,
+"nombre": "Pizzas",
+"descripcion": "Pizzas al horno",
+"eliminado": false
+},
+{
+"id": 3,
+"nombre": "Bebidas",
+"descripcion": "Gaseosas y bebidas",
+"eliminado": false
+}
+]
